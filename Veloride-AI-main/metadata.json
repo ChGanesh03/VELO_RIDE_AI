@@ -1,0 +1,9 @@
+{
+  "name": "Copy of  VeloRide AI - Voice-First Ride Hailing",
+  "description": "A high-end ride-hailing application platform featuring a native Gemini-powered voice agent for end-to-end booking and fleet management.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
