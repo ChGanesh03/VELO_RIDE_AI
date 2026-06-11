@@ -53,35 +53,6 @@ veloride-ai/
 - npm or yarn
 - Gemini API Key
 
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/saket1432/Veloride-AI.git
-   cd Veloride-AI
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Configure environment**
-   
-   Create a `.env.local` file and add your Gemini API key:
-   ```env
-   GEMINI_API_KEY=your_api_key_here
-   ```
-
-4. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-
-5. **Open your browser**
-   
-   Navigate to `http://localhost:5173`
-
 ## 📜 Available Scripts
 
 | Command | Description |
@@ -104,7 +75,7 @@ Contributions are welcome! Feel free to:
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 👤 Author
+## 👤 Collaborator
 
 **Saket Devarasetty**
 
